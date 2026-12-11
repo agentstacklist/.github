@@ -6,6 +6,7 @@ We check how well developer tools work with Claude Code, Codex, Cursor, GitHub C
 
 - 🌐 **Directory:** [agentstacklist.com](https://agentstacklist.com)
 - 📈 **Trending:** [agentstacklist.com/trending](https://agentstacklist.com/trending/), the latest launches and updates for AI coding agents
-- 📦 **Open dataset:** [agentstacklist-data](https://github.com/agentstacklist/agentstacklist-data), 106 tools as JSON and CSV (CC BY 4.0)
+- 🔌 **MCP configs:** [mcp-configs](https://github.com/agentstacklist/mcp-configs), copy-paste configs for 90 verified official MCP servers
+- 📦 **Open dataset:** [agentstacklist-data](https://github.com/agentstacklist/agentstacklist-data), 111 tools as JSON and CSV (CC BY 4.0)
 - 𝕏 **X:** [@AgentStackList](https://x.com/AgentStackList)
 - ✉️ **Contact:** hello@agentstacklist.com
